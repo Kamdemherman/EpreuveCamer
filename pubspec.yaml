@@ -1,0 +1,72 @@
+name: epreuvecamer
+description: "Application Mobile Flutter Supabase pour les Anciennes Épreuves d'Examens Camerounains"
+# # 1. Authentification et Profil Utilisateur
+# Inscription/Connexion avec email, Google, Facebook
+
+# Profil utilisateur avec niveau d'étude et filières sélectionnées
+
+# Historique des épreuves consultées
+
+# Favoris pour sauvegarder les épreuves importantes
+
+# 2. Accès aux Épreuves
+# Catalogues complets par examen:
+
+# Système francophone: BEPC, Probatoire, BAC
+
+# Système anglophone: GCE O Level, GCE A Level
+
+# Filtres avancés:
+
+# # Par année (2010-2023)
+
+# # Par matière (Maths, Physique, Philosophie, etc.)
+
+# # Par série (Scientifique, Littéraire, etc.)
+#  3. Fonctionnalités d'Étude
+# Visionneuse PDF intégrée pour consulter les épreuves
+# Mode hors-ligne pour télécharger des épreuves
+# 4.Fonctionnalités Payantes 
+# Système de Micro-paiements
+
+# Achat à l'unité: Payement par réponse (50-100 FCFA par réponse)
+
+# Packages:
+
+# 10 epreuves: 400 FCFA
+
+# 50 epreuves: 1500 FCFA
+
+# Abonnement mensuel: 2500 FCFA (accès illimité)
+# # Utilise api CinetPay j'ai deja cree le compte , et stripe
+publish_to: "none"
+version: 1.0.0
+
+environment:
+  sdk: ^3.6.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.1.0
+  supabase_flutter: '>=1.10.0'
+  shared_preferences: ^2.0.0
+  google_sign_in: '>=6.2.1'
+  flutter_pdfview: ^1.0.0
+  path_provider: ^2.0.0
+  http: ^1.0.0
+  dio: ^5.0.0
+  crypto: ^3.0.3
+  url_launcher: ^6.0.0
+  permission_handler: ^12.0.0
+  pinput: ^5.0.0
+  intl_phone_field: ^3.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
